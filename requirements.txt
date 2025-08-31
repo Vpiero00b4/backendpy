@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+
+# SQLAlchemy y dependencias
+sqlalchemy[asyncio]==2.0.43
+greenlet==3.2.4
+
+# Conexión con SQL Server
+pyodbc==5.2.0
+
+# ORM y validaciones
+pydantic==2.8.2
+pydantic-settings==2.2.1
+
+# Extras útiles
+python-dotenv==1.0.1
